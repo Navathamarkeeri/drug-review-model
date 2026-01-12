@@ -1,4 +1,5 @@
 # Drug Review Text Classification
+https://navathamarkeeri-drug-review-model-app-xctyxq.streamlit.app/
 
 A machine learning project for classifying drug review effectiveness using LSNet and Transformer models.
 
