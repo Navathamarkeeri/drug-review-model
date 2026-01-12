@@ -1,0 +1,80 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints
+
+# Models
+# NOTE: For deployment, you may need to include models in the repository
+# Comment out the lines below if deploying to Streamlit Cloud or similar platforms
+# models/
+# *.pth
+# *.pt
+# *.h5
+# *.ckpt
+
+# For deployment, use Git LFS for large model files:
+# git lfs install
+# git lfs track "*.pth"
+# git lfs track "models/**"
+
+# Data
+*.tsv
+*.csv
+data/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/
+
+# Logs
+*.log
+logs/
+
+# Images
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.svg
+training_curves.png
+confusion_matrices.png
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+
